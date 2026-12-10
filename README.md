@@ -1,6 +1,6 @@
 # Artifacts for "The Exiled Prince" (anonymous submission)
 
-This repository contains the study materials for our submission.
+This repository contains the study materials for our submission. All files are in the `Exiled Prince Artifacts/` folder.
 
 ## Contents
 
