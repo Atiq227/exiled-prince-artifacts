@@ -4,13 +4,11 @@ This repository contains the study materials for our submission. All files are i
 
 ## Contents
 
-- `questionnaires/` – screening questions and pre- and post-interview questions
-- `rubric/` – scoring rubric (correct = 5, partially correct = 2.5, incorrect = 0)
-- `tutorial/` – text-based tutorial given to the control group
-- `consent/` – consent form (identifying details removed)
-- `data/` – anonymized pre- and post-interview scores for all 40 participants
-- `analysis/` – notebook that reproduces all statistical results in Section 4.7
-- `game/` – link to the playable game
+- `Pre interview questions.pdf` – screening questions, demographic questions, and pre-interview questions
+- `Post interview questions.pdf` – post-interview questions
+- `Informed consent-game.pdf`, `Informed consent-tutorial.pdf` – consent forms (English)
+- `Informed Consent (Bengali) - game.pdf`, `Informed Consent (Bengali)- tutorial.pdf` – consent forms (Bengali)
+- `Data_analysis.ipynb` – anonymized pre- and post-interview scores for all 40 participants, and the code that reproduces all statistical results in Section 4.7
 
 ## Game
 
